@@ -1,8 +1,8 @@
-Welcome to the HOME wiki!
-
 # Convention
 
-|   Name Convention                    |   Branch Strategy                     |   Commit Message Guide                |   Issue Tracker                       |  	Patch Note	 |
-| ------------------------------------- | ------------------------------------- | ------------------------------------- | -------------------------------------  | ------------------------------------- |
-| <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1567061659/noticon/zsflwysrgmkd14jwwe7v.png" width="60">             | <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1567030190/noticon/fk1jm842hd2bv4qugjsg.png" width="60">             | <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1593040672/noticon/dizq8px8toqzldoh4wqu.png" width="60">             | <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1603679563/noticon/dzpae1wmwahljrckiw1z.gif" width="60">             | <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1593397832/noticon/xmudzlguiuwsxfi3wjkj.png" width="60">             | 
-| [Name Convetion](https://github.com/PMM-Dev/moonshot/wiki/Name-Convetion)             | [Branch Strategy](https://github.com/PMM-Dev/moonshot/wiki/Branch-strategy)             | [Commit Message Guide](https://github.com/PMM-Dev/moonshot/wiki/Commit-Message-Guide)             | [Issue Tracker](https://github.com/PMM-Dev/moonshot/wiki/Issue-tracker)             | [Patch note](https://github.com/PMM-Dev/moonshot/wiki/Patch-note) |
+[total view](https://www.notion.so/72be5592e6d849cc8d03e885e87dfd57?v=1af37033d7f843dc925d81b77d619bd9)
+
+|   Name Convention                    |   Branch Strategy                     |   Commit Message Guide                |   Issue Tracker                       | 
+| ------------------------------------- | ------------------------------------- | ------------------------------------- | -------------------------------------  |
+| <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1567061659/noticon/zsflwysrgmkd14jwwe7v.png" width="60">             | <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1567030190/noticon/fk1jm842hd2bv4qugjsg.png" width="60">             | <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1593040672/noticon/dizq8px8toqzldoh4wqu.png" width="60">             | <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1603679563/noticon/dzpae1wmwahljrckiw1z.gif" width="60">             | 
+| [Name Convetion](https://www.notion.so/Name-Convetion-6e01a54708124ea084d9a2f680114d79)             | [Branch Strategy](https://www.notion.so/Branch-strategy-caca9c43be3b488990e66c1dc492d21e)             | [Commit Message Guide](https://www.notion.so/Commit-message-eb8354199b5e4ed89878dfc6c03631c3)             | [Issue Tracker](https://www.notion.so/Issue-tracker-3f2d59e33d444e108c7ac3c4ce9602ce)             |
